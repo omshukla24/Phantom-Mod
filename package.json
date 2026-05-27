@@ -1,0 +1,17 @@
+{
+  "name": "phantom",
+  "version": "0.1.0",
+  "description": "Locality-Sensitive Hashing repost and karma-farm detector on Reddit",
+  "main": "src/main.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node --test dist/tests/*.js",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@devvit/public-api": "^0.12.24"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
